@@ -12,11 +12,13 @@
 
 pandokary (pdy) turns Markdown into readable HTML with Pandoc, bundled themes, responsive controls, and optional offline assets.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/preview-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/preview-light.png">
-  <img src="docs/screenshots/preview-light.png" alt="pandokary rendered document preview">
-</picture>
+<p align="center">
+  <img src="docs/screenshots/preview-light.png" alt="Porcelain light theme">
+</p>
+
+<p align="center">
+  <img src="docs/screenshots/preview-dark.png" alt="Obsidian dark theme">
+</p>
 
 ## Highlights
 
