@@ -19,3 +19,4 @@ coverage.html
 .vscode/
 Thumbs.db
 *.png
+!docs/screenshots/*.png

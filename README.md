@@ -7,16 +7,15 @@
 <p align="center"><strong>Render Markdown documents with Pandoc using a polished, self-contained reader.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/dasun-sathsara/pandokary/actions"><img src="https://img.shields.io/github/actions/workflow/status/dasun-sathsara/pandokary/ci.yml?branch=main&label=CI" alt="CI status"></a>
   <a href="https://github.com/dasun-sathsara/pandokary/blob/main/LICENSE"><img src="https://img.shields.io/github/license/dasun-sathsara/pandokary" alt="License"></a>
 </p>
 
 pandokary (pdy) turns Markdown into readable HTML with Pandoc, bundled themes, responsive controls, and optional offline assets.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/preview-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/preview-light.svg">
-  <img src="docs/screenshots/preview-light.svg" alt="pandokary rendered document preview">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/preview-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/screenshots/preview-light.png">
+  <img src="docs/screenshots/preview-light.png" alt="pandokary rendered document preview">
 </picture>
 
 ## Highlights
