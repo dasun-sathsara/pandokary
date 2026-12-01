@@ -183,10 +183,10 @@
   --scale-code-block: 0.87em;
 
   --line-height-body-desktop: 1.48;
-  --line-height-body-mobile: 1.39;
+  --line-height-body-mobile: 1.35;
   --line-height-body: var(--line-height-body-desktop);
   --line-height-para-desktop: 1.48;
-  --line-height-para-mobile: 1.39;
+  --line-height-para-mobile: 1.35;
   --line-height-para: var(--line-height-para-desktop);
   --line-height-paragraph: var(--line-height-para);
   --pre-line-height: 1.44;
