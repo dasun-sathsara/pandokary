@@ -1,6 +1,6 @@
 /* =========================================
    Tables
-   Row hairlines only: no outer grid, no zebra. The frame lives on the scroll
+   Subtle row bands and dividers. The frame lives on the scroll
    wrapper; the expand and rotate buttons sit above it, never over cells.
    ========================================= */
 
@@ -28,16 +28,24 @@ main th {
   font-family: var(--font-heading);
   font-weight: var(--heading-font-weight, 560);
   color: var(--color-text);
-  background: color-mix(in oklab, var(--color-accent) 5%, var(--color-surface-alt));
+  background: color-mix(in oklab, var(--color-accent) 10%, var(--color-bg));
   border-bottom-color: var(--accent-rule);
+}
+
+main tr > :is(th, td) + :is(th, td) {
+  border-inline-start: 1px solid color-mix(in oklab, var(--color-border) 65%, transparent);
 }
 
 main tbody tr:last-child td {
   border-bottom: none;
 }
 
+main tbody tr:nth-child(even) {
+  background-color: color-mix(in oklab, var(--color-text) 3%, var(--color-bg));
+}
+
 main tbody tr:hover {
-  background: var(--color-hover);
+  background-color: var(--color-hover);
 }
 
 .table-scroll-container {

@@ -110,8 +110,8 @@ control is at least 44px.
 - **Code**: `code-bg` recessed block, softly tinted hairline border, 8px radius, no shadow. Line numbers are
   quiet, on a neutral recessed gutter with no divider. Copy is a ghost chip shown on hover. "Show More" sits below the block,
   never over its border.
-- **Tables**: no outer grid and no zebra. Row hairlines only, lightly tinted header with an accent-softened rule
-  under it, frame on the scroll container. Expand and rotate sit above the table (inside the
+- **Tables**: an accent-tinted header, subtle alternating body rows, and fine row and column dividers.
+  The frame sits on the scroll container. Expand and rotate sit above the table (inside the
   toolbar row when maximized), never over cells.
 - **Diagrams**: label text at 14px (Mermaid's 16px default is the full body size and reads too large in Geist), `code-bg` surface, one toolbar row with a muted title and ghost icon buttons.
 - **TOC**: no panel and no band. Muted title, ghost "Expand all / Collapse all", links with one
